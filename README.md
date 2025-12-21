@@ -1,24 +1,16 @@
-# README
+Standard Accounting COA
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+| Account Code | Account Name |
+| ------------ | ------------ |
+| **1000**     | Cash         |
+| 1010         | Cash on Hand |
+| 1020         | Cash in Bank |
+| 1030         | Petty Cash   |
 
-Things you may want to cover:
-
-* Ruby version
-
-* System dependencies
-
-* Configuration
-
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+| Account Code | Account Name    |
+| ------------ | --------------- |
+| **4000**     | Revenue         |
+| 4010         | Sales Revenue   |
+| 4020         | Service Revenue |
+| 4030         | Product Sales   |
+| 4040         | Other Income    |
