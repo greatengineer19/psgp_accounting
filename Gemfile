@@ -79,7 +79,7 @@ group :test do
   gem 'rspec-rails', '~> 6.1.0'
 
   gem 'database_cleaner-active_record', '~> 2.1'
-  gem 'shoulda-matchers', '~> 6.0'
+  gem 'shoulda-matchers', '~> 7.0'
 end
 
 gem "sidekiq", "~> 8.0"
